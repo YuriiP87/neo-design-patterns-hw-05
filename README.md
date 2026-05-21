@@ -1,22 +1,28 @@
-# Домашнє завдання до Теми Основи об’єктно-орієнтованого програмування
+# HW05 - File System Analyzer
 
-У цьому завданні ви моделюєте невелику систему, схожу на ті, з якими стикаються розробники в реальних проєктах. Завдяки цьому попрактикуєтесь у застосуванні ключових принципів ООП — інкапсуляції, композиції, наслідування і поліморфізму — у зв’язному, життєвому контексті.
+## Description
 
-## Опис завдання
+Console utility for analyzing file system directories.
 
-Вам потрібно реалізувати модель бібліотеки з підтримкою об'єктів: книги, автори, фізичні примірники, читачі, бібліотека як агрегатор. Основна мета — реалізувати предметну область з використанням ключових понять ООП у TypeScript.
+The application:
 
-## Очікувана функціональність
+- scans directories recursively
+- counts files and nested folders
+- calculates total file size
+- collects file extension statistics
+- generates reports in:
+  - JSON
+  - CSV
+  - XML
 
-### Основні класи:
+## Design Patterns
 
-- **`Author`** зберігає ім’я та список написаних книг.
-- **`Book`** реалізує `AbstractBook`, містить назву, рік, автора.
-- **`EBook`** реалізує `AbstractBook`, додає поле `url`.
-- **`Copy`** містить посилання на книгу та прапорець `isAvailable`.
-- **`Reader`** має унікальний `id`, ім’я та список позичених копій.
-- **`Library`** надає методи для:
-  - додавання книг, авторів, копій, читачів
-  - отримання вільних копій
-  - пошуку книг за автором
-- **`BorrowService`** окремий сервіс для позичання книги читачу `borrow(reader: Reader, copy: Copy)`.
+- Facade
+- Adapter
+
+## Main Components
+
+- ReportManager — high-level facade
+- AnalyzerFacade — low-level facade
+- DirectoryAnalyzer — file system analyzer
+- ReportAdapters — report format adapters

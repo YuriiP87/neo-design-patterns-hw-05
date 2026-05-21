@@ -1,7 +1,26 @@
 {
+  "name": "hw05",
+  "version": "1.0.0",
+  "main": "main.ts",
+  "scripts": {
+    "start": "ts-node main.ts"
+  },
   "devDependencies": {
-    "@types/node": "^25.6.2",
+    "@types/node": "^22.19.19",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.3"
-  }
+    "typescript": "^5.9.3"
+  },
+  "description": "У цьому завданні ви моделюєте невелику систему, схожу на ті, з якими стикаються розробники в реальних проєктах. Завдяки цьому попрактикуєтесь у застосуванні ключових принципів ООП — інкапсуляції, композиції, наслідування і поліморфізму — у зв’язному, життєвому контексті.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YuriiP87/neo-design-patterns-hw-05.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/YuriiP87/neo-design-patterns-hw-05/issues"
+  },
+  "homepage": "https://github.com/YuriiP87/neo-design-patterns-hw-05#readme"
 }
